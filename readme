@@ -1,0 +1,20 @@
+# ForIT Challenge
+
+Aplicación simple de tareas usando Node.js, Express y React. 
+
+## Funciones:
+
+Crear tareas  
+Marcar como completadas  
+Eliminar tareas  
+## Backend
+
+cd backend
+npm install
+node server.js
+
+## Frontend
+
+cd frontend
+npm install
+npm run dev
